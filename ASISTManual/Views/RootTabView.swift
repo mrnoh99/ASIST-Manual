@@ -38,6 +38,8 @@ struct SessionListView: View {
                         .font(.footnote).foregroundStyle(.secondary)
                 }
                 .padding(.vertical, 4)
+            } footer: {
+                Text(Attribution.shortCredit)
             }
             ForEach(tracks, id: \.self) { track in
                 Section(track) {
