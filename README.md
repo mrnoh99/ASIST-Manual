@@ -21,6 +21,17 @@ Intervention Skills Training)의 **진행자 매뉴얼 및 안내서**(개정판
 - **위기 자원 탭** — 자살예방상담전화(109), 청소년전화(1388) 등 실제 공공
   상담 번호로 원터치 연결 + 전문 기관 연계 안내
 
+## 에디션
+
+| 에디션 | 프로젝트 | 대상 기기 | 색상 테마 |
+|--------|----------|-----------|-----------|
+| iPhone/iPad 공용 | `ASISTManual.xcodeproj` | iPhone · iPad | 틸블루 + 바이올렛 + 앰버 |
+| **iPad 전용** | `ASISTManual-iPad.xcodeproj` | iPad 전용 | 인디고 + 플럼 + 그린 |
+
+두 에디션은 **레이아웃·기능이 완전히 동일**하며 **색상 테마만 다릅니다**.
+iPad 전용 에디션은 소스가 `ASISTManual-iPad/` 폴더에 있고 `Theme.swift`의
+색상 값만 교체되어 있습니다.
+
 ## 기술 스택
 
 - SwiftUI (iOS 16+)
